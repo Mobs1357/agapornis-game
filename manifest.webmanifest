@@ -1,0 +1,15 @@
+{
+  "name": "Agapornis Life",
+  "short_name": "Agapornis",
+  "description": "Criação de agapornis (Agapornis roseicollis) com genética, viveiros 3D e economia.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101c19",
+  "theme_color": "#172b25",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

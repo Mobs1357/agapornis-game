@@ -1,18 +1,22 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#172b25">
-<title>Agapornis Life</title><link rel="stylesheet" href="./style.css">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#172b25">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<title>Agapornis Life</title>
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<div id="rotate">Gire o celular para jogar na horizontal.</div>
-<header><div><strong>AGAPORNIS LIFE</strong><small>Seu criadouro de roseicollis</small></div><div class="stats"><span>🪙 <b id="coins">500</b></span><span>☀️ Dia <b id="day">1</b></span><span>⭐ Nv. <b id="level">1</b></span></div></header>
-<main><section class="scene-panel"><div class="scene-title"><select id="aviarySelect" aria-label="Escolher viveiro"></select><span id="birdCount">3 aves</span></div><div id="scene"></div><div class="scene-help">Arraste para girar a câmera · Toque em uma ave para selecionar</div></section>
-<aside><section class="panel selected"><h2 id="birdName">Sol</h2><div class="bird-sub" id="birdMeta">Macho · Verde</div><div class="meters" id="meters"></div><div class="actions"><button id="feed">🌾 Alimentar</button><button id="water">💧 Dar água</button><button id="pet">💚 Fazer carinho</button></div></section>
-<section class="panel"><h3>Criação</h3><div class="pair-row"><select id="maleSelect" aria-label="Macho"></select><select id="femaleSelect" aria-label="Fêmea"></select></div><button id="makePair" class="wide">Formar casal</button><div id="pairList" class="compact-list"></div><button id="makeNest" class="wide secondary">Construir ninho do casal selecionado</button><button id="clutch" class="wide secondary">Iniciar postura</button><div id="eggList" class="compact-list"></div></section>
-<section class="panel"><h3>Loja e expansão</h3><div class="shop"><button data-buy="feed">Ração ×5 · 25🪙</button><button data-buy="water">Água ×5 · 10🪙</button><button data-buy="wood">Madeira ×2 · 30🪙</button></div><div class="expand"><input id="aviaryName" placeholder="Nome do novo viveiro"><button id="expand">Expandir · 300🪙</button></div><button id="nextDay" class="wide day-button">Avançar 1 dia</button></section>
-<section class="panel"><h3>Diário</h3><div id="log" class="log"></div></section></aside></main>
-<footer>Protótipo 0.1 · Reprodução e genética ainda em desenvolvimento. Os resultados biológicos são simplificados e não devem orientar cruzamentos reais.</footer>
+<canvas id="scene" aria-label="Viveiro 3D"></canvas>
+<div id="ui"></div>
+<div id="banner" hidden></div>
+<div id="rotate"><div>↻<br>Gire o aparelho para a horizontal para jogar.</div></div>
+<noscript>Este jogo precisa de JavaScript.</noscript>
 <script type="module" src="./src/main.js"></script>
-</body></html>
+</body>
+</html>
